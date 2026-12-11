@@ -24,7 +24,7 @@ npm run dev              # http://localhost:5173
 - Root Directory: `frontend-comolamiel`
 - Build Command: `npm install && npm run build`
 - Publish Directory: `dist`
-- Variable de entorno: `VITE_BASE_URL=https://<backend>.onrender.com/api`
+- Variable de entorno: `VITE_BASE_URL=https://comolamiel-backend.onrender.com/api`
 - Rewrite: `/*` → `/index.html`
 
 Guía completa: ver el Manual de despliegue y el Manual de usuario del proyecto.

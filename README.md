@@ -7,4 +7,4 @@ Aplicación web para el control de inventarios: catálogo de productos, director
 | [`backend-comolamiel/`](backend-comolamiel/) | API REST (Node.js, Express, MongoDB) |
 | [`frontend-comolamiel/`](frontend-comolamiel/) | Interfaz web (React, Vite, Tailwind CSS) |
 
-**Aplicación desplegada:** `https://<frontend>.onrender.com` · **API:** `https://<backend>.onrender.com`
+**Aplicación desplegada:** https://comolamiel-frontend.onrender.com · **API:** https://comolamiel-backend.onrender.com
