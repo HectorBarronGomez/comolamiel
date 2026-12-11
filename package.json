@@ -1,0 +1,7 @@
+{
+  "name": "comolamiel",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix backend-comolamiel run dev"
+  }
+}
