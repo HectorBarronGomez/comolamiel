@@ -1,3 +1,6 @@
+// Modelo de producto (colección "productos"). "nombre" es único y "stockActual" solo
+// se incrementa automáticamente al registrar entradas (ver entradas.controller.js).
+
 import mongoose from 'mongoose';
 
 const productSchema = new mongoose.Schema(

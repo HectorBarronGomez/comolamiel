@@ -1,3 +1,8 @@
+// Contexto de autenticación: guarda el usuario y el token en el estado y en localStorage
+// (para conservar la sesión al recargar) y expone signin/logout a toda la aplicación.
+// No hay registro desde la interfaz: los usuarios los da de alta un Administrador
+// mediante la API (POST /api/auth/register).
+
 import { createContext, useContext, useState } from 'react';
 import api from '../api/axios';
 
@@ -47,7 +52,7 @@ export const AuthProvider = ({ children }) => {
     try {
       await api.post('/auth/logout');
     } catch {
-      // Continuar limpieza local aunque el token haya expirado
+      // Aunque el backend responda error (p. ej. token expirado), la sesión local se limpia igual.
     } finally {
       setUser(null);
       setToken(null);

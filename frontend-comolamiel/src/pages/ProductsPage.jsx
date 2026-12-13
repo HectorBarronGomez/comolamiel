@@ -1,3 +1,6 @@
+// Catálogo de productos: búsqueda por nombre, alta, edición y baja con confirmación.
+// El umbral de stock bajo (10 unidades) también está en DashboardPage.jsx.
+
 import { useEffect, useState } from 'react';
 import { Plus, Search, Pencil, Trash2, X, AlertTriangle } from 'lucide-react';
 import api from '../api/axios';

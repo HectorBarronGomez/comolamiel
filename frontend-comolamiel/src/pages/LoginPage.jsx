@@ -1,3 +1,6 @@
+// Pantalla de inicio de sesión. Valida que los campos no estén vacíos y muestra los
+// mensajes de error que devuelve el backend.
+
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Lock, Mail, AlertCircle } from 'lucide-react';

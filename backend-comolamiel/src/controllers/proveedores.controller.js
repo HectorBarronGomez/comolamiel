@@ -1,3 +1,7 @@
+// Controlador de proveedores: listado, alta, edición y baja (la baja solo la permite
+// la ruta a un Administrador). Igual que con productos, eliminar un proveedor no
+// elimina las entradas que lo referencian.
+
 import mongoose from 'mongoose';
 import Proveedor from '../models/proveedor.model.js';
 

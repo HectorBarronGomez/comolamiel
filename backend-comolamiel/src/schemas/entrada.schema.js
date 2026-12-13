@@ -1,3 +1,6 @@
+// Esquema de Zod para registrar entradas de almacén. productoId y proveedorId deben
+// ser ObjectId válidos de MongoDB (24 caracteres hexadecimales).
+
 import { z } from 'zod';
 
 export const createEntradaSchema = z.object({

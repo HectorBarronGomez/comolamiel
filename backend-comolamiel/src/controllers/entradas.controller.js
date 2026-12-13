@@ -1,3 +1,6 @@
+// Controlador de entradas de almacén: historial y registro. Registrar una entrada
+// incrementa el stockActual del producto.
+
 import Entrada from '../models/entrada.model.js';
 import Product from '../models/product.model.js';
 import Proveedor from '../models/proveedor.model.js';
@@ -37,7 +40,9 @@ export const createEntrada = async (req, res) => {
 
     const entradaGuardada = await nuevaEntrada.save();
 
-    // Incremento automático del stockActual en la colección productos (HU-04)
+    // Incremento automático del stock (historia de usuario HU-04). Se usa $inc para que dos
+// entradas simultáneas no se pisen. Nota: no es una transacción; si esta operación fallara
+// después de guardar la entrada, el stock quedaría desfasado y habría que corregirlo a mano.
     const productoActualizado = await Product.findByIdAndUpdate(
       productoId,
       { $inc: { stockActual: cantidad } },

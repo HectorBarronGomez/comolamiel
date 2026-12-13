@@ -1,3 +1,7 @@
+// Entradas de almacén: formulario para registrar mercancía recibida e historial.
+// Nota: la columna "Stock Resultante" muestra el stock ACTUAL del producto (viene del
+// populate), no el que tenía justo después de cada entrada.
+
 import { useEffect, useState } from 'react';
 import { ArrowDownToLine, CheckCircle2, AlertCircle } from 'lucide-react';
 import api from '../api/axios';

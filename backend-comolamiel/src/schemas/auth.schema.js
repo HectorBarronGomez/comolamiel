@@ -1,3 +1,6 @@
+// Esquemas de Zod para registro e inicio de sesión. Los mensajes se muestran tal cual
+// al usuario, por eso están redactados en español.
+
 import { z } from 'zod';
 
 export const registerSchema = z.object({

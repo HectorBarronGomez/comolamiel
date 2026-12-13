@@ -1,3 +1,6 @@
+// Esquemas de Zod para proveedores. La regla del teléfono (10 dígitos) debe coincidir
+// con la del modelo proveedor.model.js.
+
 import { z } from 'zod';
 
 export const createProveedorSchema = z.object({

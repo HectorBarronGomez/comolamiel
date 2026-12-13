@@ -1,3 +1,6 @@
+// Rutas de entradas de almacén (/api/entradas). Requieren sesión; no hay edición ni
+// borrado de entradas para conservar el historial del inventario.
+
 import { Router } from 'express';
 import { getEntradas, createEntrada } from '../controllers/entradas.controller.js';
 import { authRequired } from '../middlewares/validateToken.js';

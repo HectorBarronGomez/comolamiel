@@ -1,3 +1,6 @@
+// Directorio de proveedores: alta, edición y baja. El botón Eliminar solo se muestra al
+// Administrador, pero quien realmente lo impide es el backend (responde 403 a otros roles).
+
 import { useEffect, useState } from 'react';
 import { Plus, Pencil, Trash2, X, Building2, Phone, Mail, UserCheck, ShieldAlert } from 'lucide-react';
 import api from '../api/axios';

@@ -1,9 +1,13 @@
+// Controlador de autenticación: registro (solo Administrador), inicio y cierre de sesión.
+// Los correos se comparan en minúsculas porque el modelo los guarda así.
+
 import bcrypt from 'bcryptjs';
 import User from '../models/user.model.js';
 import { createAccessToken } from '../libs/jwt.js';
 import { ENVIRONMENT } from '../config.js';
 
-// En producción (HTTPS en Render) la cookie viaja solo por conexión segura
+// Opciones de la cookie de sesión. En producción el frontend y el backend están en dominios
+// distintos de Render, por eso se usa sameSite "none" (que exige "secure", es decir, HTTPS).
 const cookieOptions = {
   httpOnly: true,
   secure: ENVIRONMENT === 'production',

@@ -1,3 +1,6 @@
+// Conexión a MongoDB con Mongoose. Si la conexión falla, el proceso termina para
+// que Render marque el despliegue como fallido en lugar de quedar a medias.
+
 import mongoose from 'mongoose';
 import { MONGODB_URL } from './config.js';
 

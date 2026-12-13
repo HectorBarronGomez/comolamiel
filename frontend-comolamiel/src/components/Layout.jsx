@@ -1,3 +1,7 @@
+// Estructura común de las páginas privadas: barra superior (usuario, rol y cerrar sesión),
+// menú lateral y el área donde React Router dibuja la página actual (<Outlet />).
+// Para agregar un módulo nuevo al menú, añadirlo en navItems y su ruta en App.jsx.
+
 import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { LayoutDashboard, Package, Truck, ArrowDownToLine, LogOut, ShieldCheck, User } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';

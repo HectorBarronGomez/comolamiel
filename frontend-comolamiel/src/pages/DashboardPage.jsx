@@ -1,3 +1,7 @@
+// Panel General: métricas del inventario y últimas entradas.
+// El umbral de stock bajo (10 unidades) también está en ProductsPage.jsx; si se cambia,
+// actualizarlo en ambos archivos.
+
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Package, AlertTriangle, Truck, ArrowDownToLine } from 'lucide-react';

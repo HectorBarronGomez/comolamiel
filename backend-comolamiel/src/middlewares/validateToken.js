@@ -1,3 +1,11 @@
+// Middlewares de autenticación y autorización.
+// - authRequired: acepta el token en la cookie "token" o en el encabezado
+//   "Authorization: Bearer <token>" (el frontend usa este último, guardado en localStorage).
+//   Si es válido, deja el payload { id, rol } en req.user.
+// - adminRequired: siempre se coloca DESPUÉS de authRequired, porque usa req.user.
+// La restricción por rol se aplica aquí, en el servidor; ocultar botones en el
+// frontend es solo una ayuda visual.
+
 import jwt from 'jsonwebtoken';
 import { TOKEN_SECRET } from '../config.js';
 

@@ -1,3 +1,6 @@
+// Modelo de proveedor (colección "proveedores"). El teléfono son exactamente 10 dígitos;
+// la misma regla está en schemas/proveedor.schema.js y deben mantenerse iguales.
+
 import mongoose from 'mongoose';
 
 const proveedorSchema = new mongoose.Schema(

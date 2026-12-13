@@ -1,3 +1,6 @@
+// Rutas de productos (/api/productos). Todas requieren sesión; cualquier rol puede
+// consultar, crear, editar y eliminar productos.
+
 import { Router } from 'express';
 import {
   getProducts,

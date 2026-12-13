@@ -1,3 +1,5 @@
+// Rutas de autenticación (/api/auth). Solo /login es pública.
+
 import { Router } from 'express';
 import { register, login, logout } from '../controllers/auth.controller.js';
 import { validateSchema } from '../middlewares/validator.middleware.js';

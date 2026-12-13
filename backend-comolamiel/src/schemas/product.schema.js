@@ -1,3 +1,6 @@
+// Esquemas de Zod para productos. El de actualización es parcial: permite enviar
+// solo los campos que cambian.
+
 import { z } from 'zod';
 
 export const createProductSchema = z.object({

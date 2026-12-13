@@ -1,3 +1,6 @@
+// Modelo de entrada de almacén (colección "entradas_inventario"). Guarda referencias al
+// producto y al proveedor; al consultarlas se usa populate() para traer sus nombres.
+
 import mongoose from 'mongoose';
 
 const entradaSchema = new mongoose.Schema(

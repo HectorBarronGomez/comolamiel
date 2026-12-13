@@ -1,3 +1,7 @@
+// Controlador de productos: listado con búsqueda, consulta, alta, edición y baja.
+// Limitación conocida: al eliminar un producto NO se eliminan sus entradas de almacén;
+// el frontend las muestra como "Producto eliminado".
+
 import mongoose from 'mongoose';
 import Product from '../models/product.model.js';
 

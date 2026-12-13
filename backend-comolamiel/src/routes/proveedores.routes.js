@@ -1,3 +1,6 @@
+// Rutas de proveedores (/api/proveedores). Todas requieren sesión; eliminar requiere
+// además el rol de Administrador.
+
 import { Router } from 'express';
 import {
   getProveedores,

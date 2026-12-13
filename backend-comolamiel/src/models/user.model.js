@@ -1,3 +1,6 @@
+// Modelo de usuario (colección "usuarios"). La contraseña se guarda siempre cifrada
+// con bcrypt (ver auth.controller.js y scripts/setup.js); nunca en texto plano.
+
 import mongoose from 'mongoose';
 
 const userSchema = new mongoose.Schema(

@@ -1,3 +1,9 @@
+// Definición de rutas. /login es pública; el resto pasa por ProtectedRoute (exige sesión)
+// y se muestra dentro de Layout (barra superior y menú lateral). Cualquier ruta
+// desconocida redirige a /dashboard.
+// En Render, el sitio estático necesita la regla Rewrite /* -> /index.html para que
+// estas rutas funcionen al recargar la página.
+
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
 import ProtectedRoute from './components/ProtectedRoute';

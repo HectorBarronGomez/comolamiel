@@ -1,6 +1,10 @@
+// Cliente HTTP único para hablar con el backend. Todas las páginas deben usar esta
+// instancia (no axios directamente) para que se agregue el token y se maneje el 401.
+
 import axios from 'axios';
 
-// URL del backend: se define en .env (local) o en las variables de entorno de Render
+// URL del backend: VITE_BASE_URL en .env (local) o en Environment de Render.
+// Vite la incrusta al compilar: si cambia, hay que volver a desplegar el frontend.
 const api = axios.create({
   baseURL: import.meta.env.VITE_BASE_URL || 'http://localhost:4000/api',
   withCredentials: true,
